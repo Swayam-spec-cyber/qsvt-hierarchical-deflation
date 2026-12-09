@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Classical Spectral Deflation of Dense Hierarchical Operators for Quantum Singular Value Transformation"
+message: "If you use this code or numerical dataset, please cite it using the metadata below."
+type: software
+version: "1.0.0"
+date-released: "2026-12-09"
+license: MIT
+repository-code: "https://github.com/Swayam-spec-cyber/qsvt-hierarchical-deflation"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25020084"
+    description: "Archived code and frozen numerical release (QST_full_20261124_161311_990141)"
+authors:
+  - family-names: "Kamble"
+    given-names: "Swayam Gajanan"
+    affiliation: "Vishwakarma Institute of Information Technology, Pune 411048, India"
+    email: "swayam.22311159@viit.ac.in"
+  - family-names: "Verma"
+    given-names: "Prashant"
+    affiliation: "Scientific Analysis Group, DRDO, Civil Lines, Delhi 110054, India"
+    email: "prashant.sag@gov.in"
