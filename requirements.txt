@@ -1,0 +1,6 @@
+numpy>=1.24,<3
+scipy>=1.11,<2
+pandas>=2,<3
+matplotlib>=3.7,<4
+# Optional acceleration: numba (use a version compatible with your NumPy/Python).
+# The runner records exact installed package versions in requirements-lock.txt.
