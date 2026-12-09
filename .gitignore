@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+QST_full_*/
+QST_quick_*/
+LAST_RUN.json
+.ipynb_checkpoints/
